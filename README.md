@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0006-zigzag-conversion) |
+| [0008-string-to-integer-atoi](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0008-string-to-integer-atoi) |
 ## Math
 |  |
 | ------- |
