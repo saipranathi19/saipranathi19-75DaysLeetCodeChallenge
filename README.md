@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0209-minimum-size-subarray-sum](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0643-maximum-average-subarray-i) |
@@ -29,10 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## String
 |  |
@@ -40,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0008-string-to-integer-atoi) |
+| [0049-group-anagrams](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0344-reverse-string) |
 ## Math
