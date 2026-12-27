@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0014-longest-common-prefix) |
 | [0048-rotate-image](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0008-string-to-integer-atoi) |
+| [0014-longest-common-prefix](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0168-excel-sheet-column-title) |
@@ -109,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0177-nth-highest-salary) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0181-employees-earning-more-than-their-managers) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
