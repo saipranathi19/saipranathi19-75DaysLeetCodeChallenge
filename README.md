@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Sorting
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0008-string-to-integer-atoi) |
+| [0013-roman-to-integer](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0125-valid-palindrome) |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0048-rotate-image) |
 | [0168-excel-sheet-column-title](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0168-excel-sheet-column-title) |
 | [0509-fibonacci-number](https://github.com/saipranathi19/saipranathi19-75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
